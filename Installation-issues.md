@@ -10,5 +10,5 @@ The full text of the error is `ValueError: numpy.ndarray size changed, may indic
 
 ### Hanging Import
 
-An issue in matplotlib pyplot has been reported by one user to cause a "hanging" `import gpy` on Ubunutu. This [StackOverflow](https://stackoverflow.com/questions/17490444/import-matplotlib-pyplot-hangs) post further explains the `matplotlib.pyplot` behavior. 
+An issue in matplotlib pyplot has been reported by one user to cause a "hanging" `import gpy` on Ubuntu. This [StackOverflow](https://stackoverflow.com/questions/17490444/import-matplotlib-pyplot-hangs) post further explains the hanging `matplotlib.pyplot` behavior. 
  
